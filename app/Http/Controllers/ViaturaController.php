@@ -24,8 +24,10 @@ class ViaturaController extends Controller
         ]);
     }
 
-    public function show(string $viatura): string
+    public function show(Viatura $viatura): View
     {
-        return 'Detalhe da viatura ' . e($viatura);
+        $viatura->load('marca');
+
+        return view('viaturas.show', ['viatura' => $viatura]);
     }
 }

@@ -53,6 +53,12 @@ h2 { margin: 2rem 0 1rem; }
 
 .lista-marcas { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
 
+.preco-detalhe { font-size: 1.75rem; font-weight: 700; margin: 0.25rem 0 1rem; }
+.ficha { display: grid; grid-template-columns: max-content 1fr; gap: 0.4rem 1.5rem; background: #fff;
+         border: 1px solid var(--borda); border-radius: 10px; padding: 1rem 1.25rem; }
+.ficha dt { font-weight: 700; }
+.ficha dd { margin: 0; }
+
 @media (max-width: 600px) {
     .topo nav { flex-direction: column; padding: 0.5rem 0; gap: 0.25rem; }
 }

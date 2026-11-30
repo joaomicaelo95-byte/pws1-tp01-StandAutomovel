@@ -14,7 +14,7 @@ Route::get('/viaturas/{viatura}', [ViaturaController::class, 'show'])
     ->name('viaturas.show');
 
 Route::get('/marcas', [MarcaController::class, 'index'])->name('marcas.index');
-Route::get('/marcas/{marca}', [MarcaController::class, 'show'])->name('marcas.show');
+Route::get('/marcas/{marca:slug}', [MarcaController::class, 'show'])->name('marcas.show');
 
 Route::fallback(function () {
     return response()->view('errors.404', [], 404);

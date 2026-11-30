@@ -10,7 +10,10 @@
     @else
         <div class="grelha">
             @foreach ($marcas as $marca)
-                <!-- marcas -->
+                <article class="cartao">
+                    <h3><a href="{{ route('marcas.show', $marca->slug) }}">{{ $marca->nome }}</a></h3>
+                    <p>{{ $marca->pais }} · {{ $marca->viaturas_count }} {{ $marca->viaturas_count === 1 ? 'viatura' : 'viaturas' }}</p>
+                </article>
             @endforeach
         </div>
     @endif
