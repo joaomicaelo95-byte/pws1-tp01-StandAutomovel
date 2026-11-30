@@ -19,7 +19,7 @@
     @else
         <div class="grelha">
             @foreach ($viaturas as $viatura)
-                <!-- viaturas -->
+                <x-cartao-viatura :viatura="$viatura" />
             @endforeach
         </div>
     @endif

@@ -43,7 +43,7 @@ h2 { margin: 2rem 0 1rem; }
 .cartao { background: #fff; border: 1px solid var(--borda); border-radius: 10px; padding: 1rem; }
 .cartao h3 { margin: 0.4rem 0; font-size: 1.1rem; }
 .cartao p { margin: 0; color: var(--cinza); }
-.preco { font-size: 1.25rem; font-weight: 700; color: var(--escuro); }
+.cartao .preco { font-size: 1.25rem; font-weight: 700; color: var(--escuro); }
 .etiqueta { display: inline-block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em;
             font-weight: 700; background: var(--destaque); color: var(--escuro); border-radius: 4px; padding: 0.1rem 0.5rem; }
 

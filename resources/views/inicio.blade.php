@@ -15,7 +15,7 @@
     @else
         <div class="grelha">
             @foreach ($viaturas as $viatura)
-                {{-- aqui entra o cartão da viatura --}}
+                <x-cartao-viatura :viatura="$viatura" />
             @endforeach
         </div>
     @endif
