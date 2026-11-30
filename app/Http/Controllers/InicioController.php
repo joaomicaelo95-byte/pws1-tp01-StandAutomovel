@@ -3,11 +3,12 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use Illuminate\View\View;
 
 class InicioController extends Controller
 {
-    public function index(): string
+    public function index(): View
     {
-        return 'Página inicial do stand';
+        return view('inicio');
     }
 }

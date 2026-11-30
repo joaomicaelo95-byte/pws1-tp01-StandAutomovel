@@ -1,0 +1,22 @@
+/* Tio dos Carros · folha de estilo própria */
+:root {
+    --escuro: #002f34;
+    --destaque: #23e5db;
+    --fundo: #f2f4f5;
+    --texto: #002f34;
+    --cinza: #5f7d82;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: var(--texto); background: var(--fundo); line-height: 1.5; display: flex; flex-direction: column; min-height: 100vh; }
+a { color: var(--escuro); }
+.contentor { max-width: 1000px; margin: 0 auto; padding: 0 1rem; }
+
+.topo { background: var(--escuro); }
+.topo nav { display: flex; align-items: center; justify-content: space-between; min-height: 3.5rem; }
+.topo a { color: #fff; text-decoration: none; }
+.topo .marca { font-weight: 700; font-size: 1.2rem; }
+.topo ul { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+.topo a[aria-current="page"] { border-bottom: 2px solid var(--destaque); }
+
+main { flex: 1; width: 100%; padding-top: 1.5rem; padding-bottom: 2rem; }
+.rodape { background: var(--escuro); color: #cfe3e5; padding: 1rem 0; font-size: 0.9rem; }
