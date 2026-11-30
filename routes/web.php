@@ -17,5 +17,5 @@ Route::get('/marcas', [MarcaController::class, 'index'])->name('marcas.index');
 Route::get('/marcas/{marca}', [MarcaController::class, 'show'])->name('marcas.show');
 
 Route::fallback(function () {
-    return response('Página não encontrada', 404);
+    return response()->view('errors.404', [], 404);
 });

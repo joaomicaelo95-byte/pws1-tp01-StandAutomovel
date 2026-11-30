@@ -3,12 +3,13 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use Illuminate\View\View;
 
 class MarcaController extends Controller
 {
-    public function index(): string
+    public function index(): View
     {
-        return 'Lista de marcas';
+        return view('marcas.index', ['marcas' => collect()]);
     }
 
     public function show(string $marca): string

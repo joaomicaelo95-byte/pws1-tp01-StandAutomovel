@@ -9,6 +9,9 @@ class InicioController extends Controller
 {
     public function index(): View
     {
-        return view('inicio');
+        return view('inicio', [
+            'viaturas' => collect(),
+            'marcas' => collect(),
+        ]);
     }
 }
